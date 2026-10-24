@@ -14,7 +14,7 @@
 
 🤝 I’m looking to collaborate on **Open Source Projects, SaaS Products, and Modern Web Applications**
 
-💬 Ask me about **System Design, Multi-Agents, Agentic Development, ChatBots, Database Design, High Level Architecture, JavaScript, Python, APIs**
+💬 Ask me about **System Design, Multi-Agents, Agentic Development, ChatBots, Database Design, High Level Architecture**
 
 ⚡ Fun fact: **I enjoy turning complex problems into clean and user-friendly solutions**
 
