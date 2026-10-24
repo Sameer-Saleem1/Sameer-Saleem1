@@ -8,15 +8,13 @@
 
 ---
 
-# 💫 About Me
+# 💫 About Me 
 
-💻 I’m currently building full-stack web applications using **Next.js, React.js, Node.js, Express.js, and PostgreSQL**
+🌱 I’m currently learning **advanced backend architecture, system design, and cloud architecture**
 
-🌱 I’m currently learning **advanced backend architecture, system design, and cloud deployment**
+🤝 I’m looking to collaborate on **Open Source Projects, SaaS Products, and Modern Web Applications**
 
-🤝 I’m looking to collaborate on **Open Source Projects, SaaS Products, and Modern Web Apps**
-
-💬 Ask me about **React.js, Next.js, JavaScript, APIs, Prisma, PostgreSQL, MongoDB**
+💬 Ask me about **System Design, Multi-Agents, Agentic Development, ChatBots, Database Design, High Level Architecture, JavaScript, Python, APIs**
 
 ⚡ Fun fact: **I enjoy turning complex problems into clean and user-friendly solutions**
 
