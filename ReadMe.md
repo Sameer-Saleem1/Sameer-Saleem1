@@ -1,63 +1,56 @@
-<div align="center">
-
-# Sameer Saleem
-
-<p align="center">
-<a href="https://sameer-saleem-portfolio.vercel.app/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=3FB950&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=1A7F37&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer" alt="Full Stack SaaS Product Developer">
-</picture></a>
+<p>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Sameer Saleem, Full Stack SaaS Product Developer. Number 10.">
+</picture>
 </p>
 
-<a href="https://sameer-saleem-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zIDVsNyA3LTcgN00xMiAxOWg5Ii8%2BPC9zdmc%2B&logoColor=white" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/sameer-saleem-4898b0221"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyIDIgMCAxIDEgMCA0IDIgMiAwIDAgMSAwLTR6TTkgOWg0djJjMS0zIDgtMyA4IDN2N2gtNHYtNmMwLTMtNC0zLTQgMHY2SDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:sameersaleemq75@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://instagram.com/_sameersaleem"><img src="https://img.shields.io/badge/Instagram-21262d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+I build SaaS products end to end, from the database to the interface. Ask me about system design, multi-agent systems, chatbots or database design. I'm going deeper into backend and cloud architecture, and I'm happy to team up on open source, SaaS products and modern web apps.
 
-</div>
-
-### `~/starting-xi`
-
-<p align="center">
-<img src="starting-xi.svg" width="100%" alt="My tech stack as a 4-3-3 football formation. Goalkeeper: Git. Defence: PostgreSQL, MongoDB, MySQL, Prisma. Midfield: Node.js, Express, AWS. Attack: React, Next.js, TypeScript. Bench: Tailwind CSS, Redux, JWT, GitHub, Postman, Vercel.">
+<p>
+<a href="https://sameer-saleem-portfolio.vercel.app/"><img src="assets/link-portfolio.svg" width="148" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/sameer-saleem-4898b0221"><img src="assets/link-linkedin.svg" width="148" alt="LinkedIn"></a>
+<a href="mailto:sameersaleemq75@gmail.com"><img src="assets/link-email.svg" width="148" alt="Email"></a>
+<a href="https://instagram.com/_sameersaleem"><img src="assets/link-instagram.svg" width="148" alt="Instagram"></a>
 </p>
 
-### `~/player-profile`
+### The line-up
 
-```ts
-const sameer = {
-  position: "Full Stack SaaS Product Developer",
-  training: ["advanced backend architecture", "system design", "cloud architecture"],
-  teamUpOn: ["open source projects", "SaaS products", "modern web applications"],
-  askMeAbout: [
-    "system design", "multi-agent systems", "agentic development",
-    "chatbots", "database design", "high-level architecture",
-  ],
-  playingStyle: "turning complex problems into clean, user-friendly solutions",
-  awayFromTheKeyboard: "football ⚽",
-};
-```
+<p>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/lineup-mobile.svg">
+  <img src="assets/lineup.svg" width="100%" alt="My tech stack as a 3-2-4-1 football line-up. Goalkeeper: Git. Back three: PostgreSQL, AWS, MySQL. Midfield: Node.js, Express. Attack: React, Sameer (captain, number 10), Prisma, TypeScript, with Next.js up front. Substitutes: Tailwind CSS, Redux, JWT, MongoDB, GitHub, Postman, Vercel.">
+</picture>
+</p>
 
-### `~/highlights`
+### Highlights
 
-| Project | What it does |
-| :-- | :-- |
-| **[Lunaris Market](https://github.com/Sameer-Saleem1/Lunaris-Market)**<br>[Live site](https://lunaris-market.vercel.app) | Online store with email-verified accounts, product search, cart, checkout and admin APIs<br>`Next.js` `Prisma` `PostgreSQL` |
-| **[VocalBloom](https://github.com/Sameer-Saleem1/VocalBloom)**<br>[Live site](https://vocal-bloom.vercel.app) | Speech practice for autistic children, with real-time speech recognition and progress tracking<br>`Next.js` `TypeScript` `Firebase` |
-| **[Interview Simulator](https://github.com/Sameer-Saleem1/AI-Powered-Developer-Interview-Simulator-Frontend)**<br>[Live site](https://ai-powered-developer-interview-simu.vercel.app) | Mock developer interviews powered by AI, with results and a dashboard<br>`React` `TypeScript` `Tailwind CSS` |
+<p>
+<a href="https://lunaris-market.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lunaris-market-dark.svg"><img src="assets/lunaris-market-light.svg" width="278" alt="Lunaris Market: online store with verified accounts, product search, cart, checkout and an admin side. Next.js, Prisma, PostgreSQL."></picture></a>
+<a href="https://github.com/Sameer-Saleem1/AI-Powered-Developer-Interview-Simulator-Frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/interview-simulator-dark.svg"><img src="assets/interview-simulator-light.svg" width="278" alt="Interview Simulator: AI mock interviews for developers, with results and a stats dashboard. React, TypeScript, Tailwind CSS."></picture></a>
+<a href="https://vocal-bloom.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vocalbloom-dark.svg"><img src="assets/vocalbloom-light.svg" width="278" alt="VocalBloom: helps autistic children practise speech, with live speech recognition. Next.js, TypeScript, Firebase."></picture></a>
+</p>
 
-### `~/match-stats`
+Source: [Lunaris Market](https://github.com/Sameer-Saleem1/Lunaris-Market), [Interview Simulator](https://github.com/Sameer-Saleem1/AI-Powered-Developer-Interview-Simulator-Frontend), [VocalBloom](https://github.com/Sameer-Saleem1/VocalBloom)
 
-<p align="center">
+### Match stats
+
+<p>
 <a href="https://github.com/Sameer-Saleem1"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=8B949E">
-  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=1A7F37&fire=1A7F37&currStreakLabel=1A7F37&currStreakNum=1F2328&sideNums=1F2328&sideLabels=1F2328&dates=59636E&stroke=59636E" alt="GitHub contribution streak">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&border_radius=13&disable_animations=true&card_width=495&background=111C3B&ring=6CABDD&fire=FFC659&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=B9C6DE&stroke=6CABDD">
+  <source media="(max-width: 640px)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&border_radius=13&disable_animations=true&card_width=495&background=F3F8FC&ring=6CABDD&fire=1C2C5B&currStreakLabel=1C2C5B&currStreakNum=1C2C5B&sideNums=1C2C5B&sideLabels=1C2C5B&dates=3D4A6B&stroke=6CABDD">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&border_radius=13&disable_animations=true&card_width=846&background=111C3B&ring=6CABDD&fire=FFC659&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=B9C6DE&stroke=6CABDD">
+  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&border_radius=13&disable_animations=true&card_width=846&background=F3F8FC&ring=6CABDD&fire=1C2C5B&currStreakLabel=1C2C5B&currStreakNum=1C2C5B&sideNums=1C2C5B&sideLabels=1C2C5B&dates=3D4A6B&stroke=6CABDD" width="100%" alt="Total GitHub contributions, current streak and longest streak">
 </picture></a>
 </p>
 
-<p align="center">
+<p>
 <a href="https://github.com/Sameer-Saleem1"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=8B949E&line=3FB950&point=3FB950&area_color=3FB950">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=59636E&line=1A7F37&point=1A7F37&area_color=1A7F37" alt="GitHub contribution graph for the last month" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=13&height=560&days=14&bg_color=111C3B&color=B9C6DE&line=6CABDD&point=FFC659&area_color=6CABDD">
+  <source media="(max-width: 640px)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=13&height=560&days=14&bg_color=F3F8FC&color=3D4A6B&line=1C2C5B&point=6CABDD&area_color=6CABDD">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=13&height=300&days=31&bg_color=111C3B&color=B9C6DE&line=6CABDD&point=FFC659&area_color=6CABDD">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=13&height=300&days=31&bg_color=F3F8FC&color=3D4A6B&line=1C2C5B&point=6CABDD&area_color=6CABDD" width="100%" alt="GitHub contributions per day over recent weeks">
 </picture></a>
 </p>
+
+Off the pitch I support Manchester City. Favourite player: Kevin De Bruyne.
