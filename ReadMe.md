@@ -1,91 +1,97 @@
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Sameer Saleem</h1>
-<h3 align="center">Full Stack SaaS Product Developer</h3>
-
-<p align="center">
-  <img width="1584" height="396" alt="Black Modern Personal LinkedIn Banner (1)" src="https://github.com/user-attachments/assets/d4737af6-1deb-4d43-9e21-4692cb675c75" />
-</p>
-
----
-
-# 💫 About Me 
-
-🌱 I’m currently learning **advanced backend architecture, system design, and cloud architecture**
-
-🤝 I’m looking to collaborate on **Open Source Projects, SaaS Products, and Modern Web Applications**
-
-💬 Ask me about **System Design, Multi-Agents, Agentic Development, ChatBots, Database Design, High Level Architecture**
-
-⚡ Fun fact: **I enjoy turning complex problems into clean and user-friendly solutions**
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-<a href="https://instagram.com/_sameersaleem" target="blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/sameer-saleem-4898b0221" target="blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:sameersaleemq75@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-</p>
-
----
-
-# 💻 Tech Stack
-
-### Frontend
-![React](https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-
-### Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-404d59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-### Databases
-![Postgres](https://img.shields.io/badge/postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
----
-
-# 📊 GitHub Stats
+# Sameer Saleem
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&theme=tokyonight" alt="streak" />
+<a href="https://sameer-saleem-portfolio.vercel.app/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer;Multi-agent+systems+%26+agentic+development;System+design%2C+databases%2C+cloud+architecture">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer;Multi-agent+systems+%26+agentic+development;System+design%2C+databases%2C+cloud+architecture" alt="Full Stack SaaS Product Developer">
+</picture></a>
 </p>
 
+<a href="https://sameer-saleem-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik0zIDVsNyA3LTcgN00xMiAxOWg5Ii8%2BPC9zdmc%2B&logoColor=white" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/sameer-saleem-4898b0221"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyIDIgMCAxIDEgMCA0IDIgMiAwIDAgMSAwLTR6TTkgOWg0djJjMS0zIDgtMyA4IDN2N2gtNHYtNmMwLTMtNC0zLTQgMHY2SDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:sameersaleemq75@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://instagram.com/_sameersaleem"><img src="https://img.shields.io/badge/Instagram-21262d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 
+</div>
 
----
+### `~/about`
 
-# 🏆 GitHub Trophies
+```ts
+const sameer = {
+  role: "Full Stack SaaS Product Developer",
+  learning: ["advanced backend architecture", "system design", "cloud architecture"],
+  openTo: ["open source projects", "SaaS products", "modern web applications"],
+  askMeAbout: [
+    "system design", "multi-agent systems", "agentic development",
+    "chatbots", "database design", "high-level architecture",
+  ],
+  funFact: "I enjoy turning complex problems into clean, user-friendly solutions",
+};
+```
 
-![](https://github-profile-trophy.vercel.app/?username=Sameer-Saleem1&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+### `~/stack`
 
----
+<table>
+<tr>
+<td><code>frontend</code></td>
+<td>
+<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Credux&theme=dark">
+  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Credux&theme=light" alt="React, Next.js, TypeScript, Tailwind CSS, Redux" height="40">
+</picture></a>
+</td>
+</tr>
+<tr>
+<td><code>backend</code></td>
+<td>
+<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cprisma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cprisma&theme=light" alt="Node.js, Express, Prisma" height="40">
+</picture></a>
+</td>
+</tr>
+<tr>
+<td><code>databases</code></td>
+<td>
+<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cmysql&theme=dark">
+  <img src="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cmysql&theme=light" alt="PostgreSQL, MongoDB, MySQL" height="40">
+</picture></a>
+</td>
+</tr>
+<tr>
+<td><code>tools</code></td>
+<td>
+<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Cvercel%2Caws&theme=dark">
+  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Cvercel%2Caws&theme=light" alt="Git, GitHub, Postman, Vercel, AWS" height="40">
+</picture></a>
+</td>
+</tr>
+</table>
 
-# ✍️ Random Dev Quote
+### `~/projects`
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+| Project | What it does |
+| :-- | :-- |
+| **[Lunaris Market](https://github.com/Sameer-Saleem1/Lunaris-Market)**<br>[Live site](https://lunaris-market.vercel.app) | Online store with email-verified accounts, product search, cart, checkout and admin APIs<br>`Next.js` `Prisma` `PostgreSQL` |
+| **[VocalBloom](https://github.com/Sameer-Saleem1/VocalBloom)**<br>[Live site](https://vocal-bloom.vercel.app) | Speech practice for autistic children, with real-time speech recognition and progress tracking<br>`Next.js` `TypeScript` `Firebase` |
+| **[Interview Simulator](https://github.com/Sameer-Saleem1/AI-Powered-Developer-Interview-Simulator-Frontend)**<br>[Live site](https://ai-powered-developer-interview-simu.vercel.app) | Mock developer interviews powered by AI, with results and a dashboard<br>`React` `TypeScript` `Tailwind CSS` |
 
+### `~/activity`
 
+<p align="center">
+<a href="https://github.com/Sameer-Saleem1"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=8B949E">
+  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=1F2328&dates=59636E&stroke=59636E" alt="GitHub contribution streak">
+</picture></a>
+</p>
 
+<p align="center">
+<a href="https://github.com/Sameer-Saleem1"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area_color=58A6FF">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=59636E&line=0969DA&point=0969DA&area_color=0969DA" alt="GitHub contribution graph for the last month" width="100%">
+</picture></a>
+</p>
