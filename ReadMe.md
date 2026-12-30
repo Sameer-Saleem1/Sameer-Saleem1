@@ -4,8 +4,8 @@
 
 <p align="center">
 <a href="https://sameer-saleem-portfolio.vercel.app/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer;Multi-agent+systems+%26+agentic+development;System+design%2C+databases%2C+cloud+architecture">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=0969DA&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer;Multi-agent+systems+%26+agentic+development;System+design%2C+databases%2C+cloud+architecture" alt="Full Stack SaaS Product Developer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=0969DA&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer" alt="Full Stack SaaS Product Developer">
 </picture></a>
 </p>
 
