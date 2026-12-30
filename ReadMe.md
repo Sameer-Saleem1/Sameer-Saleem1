@@ -4,8 +4,8 @@
 
 <p align="center">
 <a href="https://sameer-saleem-portfolio.vercel.app/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=0969DA&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer" alt="Full Stack SaaS Product Developer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=3FB950&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1500&repeat=false&color=1A7F37&center=true&vCenter=true&width=560&height=40&lines=Full+Stack+SaaS+Product+Developer" alt="Full Stack SaaS Product Developer">
 </picture></a>
 </p>
 
@@ -16,63 +16,29 @@
 
 </div>
 
-### `~/about`
+### `~/starting-xi`
+
+<p align="center">
+<img src="starting-xi.svg" width="100%" alt="My tech stack as a 4-3-3 football formation. Goalkeeper: Git. Defence: PostgreSQL, MongoDB, MySQL, Prisma. Midfield: Node.js, Express, AWS. Attack: React, Next.js, TypeScript. Bench: Tailwind CSS, Redux, JWT, GitHub, Postman, Vercel.">
+</p>
+
+### `~/player-profile`
 
 ```ts
 const sameer = {
-  role: "Full Stack SaaS Product Developer",
-  learning: ["advanced backend architecture", "system design", "cloud architecture"],
-  openTo: ["open source projects", "SaaS products", "modern web applications"],
+  position: "Full Stack SaaS Product Developer",
+  training: ["advanced backend architecture", "system design", "cloud architecture"],
+  teamUpOn: ["open source projects", "SaaS products", "modern web applications"],
   askMeAbout: [
     "system design", "multi-agent systems", "agentic development",
     "chatbots", "database design", "high-level architecture",
   ],
-  funFact: "I enjoy turning complex problems into clean, user-friendly solutions",
+  playingStyle: "turning complex problems into clean, user-friendly solutions",
+  awayFromTheKeyboard: "football ⚽",
 };
 ```
 
-### `~/stack`
-
-<table>
-<tr>
-<td><code>frontend</code></td>
-<td>
-<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Credux&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cts%2Ctailwind%2Credux&theme=light" alt="React, Next.js, TypeScript, Tailwind CSS, Redux" height="40">
-</picture></a>
-</td>
-</tr>
-<tr>
-<td><code>backend</code></td>
-<td>
-<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cprisma&theme=dark">
-  <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cprisma&theme=light" alt="Node.js, Express, Prisma" height="40">
-</picture></a>
-</td>
-</tr>
-<tr>
-<td><code>databases</code></td>
-<td>
-<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cmysql&theme=dark">
-  <img src="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Cmysql&theme=light" alt="PostgreSQL, MongoDB, MySQL" height="40">
-</picture></a>
-</td>
-</tr>
-<tr>
-<td><code>tools</code></td>
-<td>
-<a href="https://github.com/Sameer-Saleem1?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Cvercel%2Caws&theme=dark">
-  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cpostman%2Cvercel%2Caws&theme=light" alt="Git, GitHub, Postman, Vercel, AWS" height="40">
-</picture></a>
-</td>
-</tr>
-</table>
-
-### `~/projects`
+### `~/highlights`
 
 | Project | What it does |
 | :-- | :-- |
@@ -80,18 +46,18 @@ const sameer = {
 | **[VocalBloom](https://github.com/Sameer-Saleem1/VocalBloom)**<br>[Live site](https://vocal-bloom.vercel.app) | Speech practice for autistic children, with real-time speech recognition and progress tracking<br>`Next.js` `TypeScript` `Firebase` |
 | **[Interview Simulator](https://github.com/Sameer-Saleem1/AI-Powered-Developer-Interview-Simulator-Frontend)**<br>[Live site](https://ai-powered-developer-interview-simu.vercel.app) | Mock developer interviews powered by AI, with results and a dashboard<br>`React` `TypeScript` `Tailwind CSS` |
 
-### `~/activity`
+### `~/match-stats`
 
 <p align="center">
 <a href="https://github.com/Sameer-Saleem1"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=8B949E">
-  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=1F2328&dates=59636E&stroke=59636E" alt="GitHub contribution streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=8B949E">
+  <img src="https://streak-stats.demolab.com?user=Sameer-Saleem1&hide_border=true&background=00000000&ring=1A7F37&fire=1A7F37&currStreakLabel=1A7F37&currStreakNum=1F2328&sideNums=1F2328&sideLabels=1F2328&dates=59636E&stroke=59636E" alt="GitHub contribution streak">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Sameer-Saleem1"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area_color=58A6FF">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=59636E&line=0969DA&point=0969DA&area_color=0969DA" alt="GitHub contribution graph for the last month" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=8B949E&line=3FB950&point=3FB950&area_color=3FB950">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sameer-Saleem1&hide_border=true&hide_title=true&area=true&radius=6&height=260&bg_color=00000000&color=59636E&line=1A7F37&point=1A7F37&area_color=1A7F37" alt="GitHub contribution graph for the last month" width="100%">
 </picture></a>
 </p>
